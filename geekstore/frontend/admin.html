@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administração | Geekverse</title>
+
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>Geekverse</h1>
+            <p>Painel administrativo</p>
+        </div>
+
+        <nav>
+            <a href="index.html">Voltar à loja</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="painel">
+            <h2>Gerenciamento de produtos</h2>
+            <p>Cadastre, consulte, edite e exclua os produtos da loja.</p>
+
+            <div class="acoes">
+                <input type="text" id="pesquisa" placeholder="Pesquisar produto pelo nome...">
+
+                <button id="btnNovoProduto">Novo produto</button>
+            </div>
+
+            <p id="mensagem"></p>
+
+            <div class="tabela-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Imagem</th>
+                            <th>Nome</th>
+                            <th>Categoria</th>
+                            <th>Marca</th>
+                            <th>Preço</th>
+                            <th>Quantidade</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tabelaProdutos">
+                    </tbody>
+                </table>
+            </div>
+
+            <p id="mensagemVazia"></p>
+        </section>
+
+        <dialog id="modalProduto">
+
+            <form id="formProduto">
+
+                <h2 id="tituloModal">Cadastrar produto</h2>
+
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" required>
+
+                <label for="categoria">Categoria:</label>
+                <select id="categoria" required>
+                    <option value="">Selecione</option>
+                    <option value="Action Figures">Action Figures</option>
+                    <option value="Games">Games</option>
+                    <option value="Mangás">Mangás</option>
+                    <option value="Colecionáveis">Colecionáveis</option>
+                    <option value="Acessórios">Acessórios</option>
+                </select>
+
+                <label for="descricao">Descrição:</label>
+                <textarea id="descricao" required></textarea>
+
+                <label for="marca">Marca:</label>
+                <input type="text" id="marca" required>
+
+                <label for="preco">Preço:</label>
+                <input type="number" id="preco" min="0" step="0.01" required>
+
+                <label for="quantidade">Quantidade:</label>
+                <input type="number" id="quantidade" min="0" step="1" required>
+
+                <label for="imagem_url">URL da imagem:</label>
+                <input type="url" id="imagem_url" required>
+
+                <label for="data_lancamento">Data de lançamento:</label>
+                <input type="date" id="data_lancamento">
+
+                <p>Condição:</p>
+
+                <div class="opcoes">
+                    <label>
+                        <input type="radio" name="condicao" value="Novo" checked>
+                        Novo
+                    </label>
+
+                    <label>
+                        <input type="radio" name="condicao" value="Usado">
+                        Usado
+                    </label>
+                </div>
+
+                <label class="destaque">
+                    <input type="checkbox" id="destaque">
+                    Produto em destaque
+                </label>
+
+                <div class="botoes-modal">
+                    <button type="submit" id="btnSalvar">Salvar produto</button>
+                    <button type="button" id="btnCancelar">Cancelar</button>
+                </div>
+
+            </form>
+
+        </dialog>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Geekverse - Painel administrativo</p>
+    </footer>
+
+    <script src="js/admin.js"></script>
+
+</body>
+</html>

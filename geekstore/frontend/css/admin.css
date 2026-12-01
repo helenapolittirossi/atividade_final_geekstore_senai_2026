@@ -1,0 +1,188 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFFFFF;
+    color: #44749D;
+}
+
+header {
+    background-color: #44749D;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    color: #FFFFFF;
+    font-size: 30px;
+}
+
+.logo p {
+    color: #C6D4E1;
+    margin-top: 5px;
+}
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #EBE7E0;
+}
+
+.painel {
+    padding: 40px 5%;
+}
+
+.painel h2 {
+    margin-bottom: 10px;
+}
+
+.painel > p {
+    margin-bottom: 25px;
+}
+
+.acoes {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.acoes input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #BDB8AD;
+    border-radius: 6px;
+}
+
+button {
+    background-color: #44749D;
+    color: #FFFFFF;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #BDB8AD;
+}
+
+.tabela-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+}
+
+th {
+    background-color: #44749D;
+    color: #FFFFFF;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #BDB8AD;
+}
+
+tr:nth-child(even) {
+    background-color: #EBE7E0;
+}
+
+td img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+#mensagem,
+#mensagemVazia {
+    margin: 15px 0;
+}
+
+dialog {
+    width: 90%;
+    max-width: 550px;
+    max-height: 90vh;
+    margin: auto;
+    padding: 25px;
+    border: 1px solid #BDB8AD;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    color: #44749D;
+}
+
+dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+#formProduto {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#formProduto h2 {
+    margin-bottom: 10px;
+}
+
+#formProduto input:not([type="radio"]):not([type="checkbox"]),
+#formProduto select,
+#formProduto textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #BDB8AD;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+#formProduto textarea {
+    resize: vertical;
+    min-height: 70px;
+}
+
+.opcoes {
+    display: flex;
+    gap: 20px;
+}
+
+.destaque {
+    margin: 10px 0;
+}
+
+.botoes-modal {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.botoes-modal button {
+    flex: 1;
+}
+
+#btnCancelar {
+    background-color: #BDB8AD;
+    color: #FFFFFF;
+}
+
+footer {
+    background-color: #44749D;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 25px;
+}
